@@ -1,0 +1,157 @@
+[
+ {
+  "event_id": "2e239394231e332cde58e71075761dab",
+  "home_team": "Union Berlin",
+  "away_team": "TSG Hoffenheim",
+  "kickoff": "2026-12-20T17:30:00+01:00",
+  "captured_at": "2026-12-20T16:05:14+01:00",
+  "minutes_before_kickoff": 85,
+  "source": "The Odds API (regions=eu, h2h)",
+  "bookmaker_count": 23,
+  "average": {
+   "odds_1": 3.95,
+   "odds_x": 4.18,
+   "odds_2": 1.77
+  },
+  "bookmakers": {
+   "betclic_fr": {
+    "odds_1": 3.8,
+    "odds_x": 4.35,
+    "odds_2": 1.77,
+    "last_update": "2026-12-20T15:03:40Z"
+   },
+   "coolbet": {
+    "odds_1": 4.0,
+    "odds_x": 4.25,
+    "odds_2": 1.82,
+    "last_update": "2026-12-20T15:03:16Z"
+   },
+   "unibet_fr": {
+    "odds_1": 3.7,
+    "odds_x": 4.0,
+    "odds_2": 1.7,
+    "last_update": "2026-12-20T15:04:18Z"
+   },
+   "winamax_de": {
+    "odds_1": 3.6,
+    "odds_x": 4.3,
+    "odds_2": 1.7,
+    "last_update": "2026-12-20T15:04:40Z"
+   },
+   "winamax_fr": {
+    "odds_1": 3.5,
+    "odds_x": 4.2,
+    "odds_2": 1.68,
+    "last_update": "2026-12-20T15:04:42Z"
+   },
+   "pinnacle": {
+    "odds_1": 4.16,
+    "odds_x": 4.3,
+    "odds_2": 1.81,
+    "last_update": "2026-12-20T15:05:05Z"
+   },
+   "codere_it": {
+    "odds_1": 4.0,
+    "odds_x": 4.1,
+    "odds_2": 1.77,
+    "last_update": "2026-12-20T15:05:04Z"
+   },
+   "tipico_de": {
+    "odds_1": 4.2,
+    "odds_x": 4.1,
+    "odds_2": 1.75,
+    "last_update": "2026-12-20T15:04:40Z"
+   },
+   "onexbet": {
+    "odds_1": 4.03,
+    "odds_x": 4.47,
+    "odds_2": 1.84,
+    "last_update": "2026-12-20T15:04:49Z"
+   },
+   "betfair_ex_eu": {
+    "odds_1": 4.3,
+    "odds_x": 4.4,
+    "odds_2": 1.83,
+    "last_update": "2026-12-20T15:04:48Z"
+   },
+   "betsson": {
+    "odds_1": 3.95,
+    "odds_x": 4.05,
+    "odds_2": 1.78,
+    "last_update": "2026-12-20T15:04:28Z"
+   },
+   "nordicbet": {
+    "odds_1": 4.0,
+    "odds_x": 4.1,
+    "odds_2": 1.78,
+    "last_update": "2026-12-20T15:04:32Z"
+   },
+   "unibet_se": {
+    "odds_1": 4.2,
+    "odds_x": 4.25,
+    "odds_2": 1.82,
+    "last_update": "2026-12-20T15:04:33Z"
+   },
+   "pmu_fr": {
+    "odds_1": 3.7,
+    "odds_x": 3.75,
+    "odds_2": 1.68,
+    "last_update": "2026-12-20T15:04:48Z"
+   },
+   "unibet_nl": {
+    "odds_1": 4.1,
+    "odds_x": 4.2,
+    "odds_2": 1.79,
+    "last_update": "2026-12-20T15:04:32Z"
+   },
+   "leovegas_se": {
+    "odds_1": 3.85,
+    "odds_x": 3.9,
+    "odds_2": 1.74,
+    "last_update": "2026-12-20T15:04:32Z"
+   },
+   "sport888": {
+    "odds_1": 3.75,
+    "odds_x": 4.0,
+    "odds_2": 1.75,
+    "last_update": "2026-12-20T15:04:40Z"
+   },
+   "williamhill": {
+    "odds_1": 3.75,
+    "odds_x": 4.0,
+    "odds_2": 1.75,
+    "last_update": "2026-12-20T15:04:17Z"
+   },
+   "marathonbet": {
+    "odds_1": 3.92,
+    "odds_x": 4.35,
+    "odds_2": 1.79,
+    "last_update": "2026-12-20T15:04:57Z"
+   },
+   "everygame": {
+    "odds_1": 4.0,
+    "odds_x": 4.2,
+    "odds_2": 1.75,
+    "last_update": "2026-12-20T15:03:35Z"
+   },
+   "matchbook": {
+    "odds_1": 4.3,
+    "odds_x": 4.4,
+    "odds_2": 1.83,
+    "last_update": "2026-12-20T15:04:57Z"
+   },
+   "gtbets": {
+    "odds_1": 3.95,
+    "odds_x": 4.17,
+    "odds_2": 1.79,
+    "last_update": "2026-12-20T15:04:32Z"
+   },
+   "betonlineag": {
+    "odds_1": 4.17,
+    "odds_x": 4.31,
+    "odds_2": 1.78,
+    "last_update": "2026-12-20T15:04:24Z"
+   }
+  }
+ }
+]
