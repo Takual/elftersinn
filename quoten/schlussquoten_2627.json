@@ -1,8 +1,8 @@
 {
  "source": "https://www.football-data.co.uk/mmz4281/2627/D1.csv",
  "columns": "AvgCH/AvgCD/AvgCA = Durchschnitts-Schlussquote über alle Buchmacher (football-data.co.uk)",
- "retrieved_at": "2026-12-14T22:50:28+00:00",
- "last_match_date": "2026-12-13",
+ "retrieved_at": "2026-12-22T12:46:22+00:00",
+ "last_match_date": "2026-12-20",
  "matches": [
   {
    "date": "2026-08-28",
@@ -1290,6 +1290,105 @@
    "avg_closing_1": 3.8,
    "avg_closing_x": 4.02,
    "avg_closing_2": 1.81
+  },
+  {
+   "date": "2026-12-18",
+   "time_uk": "19:30",
+   "home": "Bayern Munich",
+   "away": "Werder Bremen",
+   "fthg": 2,
+   "ftag": 0,
+   "avg_closing_1": 1.23,
+   "avg_closing_x": 6.89,
+   "avg_closing_2": 8.98
+  },
+  {
+   "date": "2026-12-19",
+   "time_uk": "14:30",
+   "home": "Augsburg",
+   "away": "Paderborn",
+   "fthg": 3,
+   "ftag": 2,
+   "avg_closing_1": 1.5,
+   "avg_closing_x": 4.72,
+   "avg_closing_2": 5.42
+  },
+  {
+   "date": "2026-12-19",
+   "time_uk": "14:30",
+   "home": "Elversberg",
+   "away": "Hamburg",
+   "fthg": 1,
+   "ftag": 1,
+   "avg_closing_1": 1.65,
+   "avg_closing_x": 4.16,
+   "avg_closing_2": 4.53
+  },
+  {
+   "date": "2026-12-19",
+   "time_uk": "14:30",
+   "home": "Leverkusen",
+   "away": "Ein Frankfurt",
+   "fthg": 4,
+   "ftag": 1,
+   "avg_closing_1": 1.4,
+   "avg_closing_x": 5.54,
+   "avg_closing_2": 5.89
+  },
+  {
+   "date": "2026-12-19",
+   "time_uk": "14:30",
+   "home": "Mainz",
+   "away": "FC Koln",
+   "fthg": 2,
+   "ftag": 2,
+   "avg_closing_1": 2.2,
+   "avg_closing_x": 3.69,
+   "avg_closing_2": 2.94
+  },
+  {
+   "date": "2026-12-19",
+   "time_uk": "17:30",
+   "home": "RB Leipzig",
+   "away": "Dortmund",
+   "fthg": 2,
+   "ftag": 0,
+   "avg_closing_1": 1.84,
+   "avg_closing_x": 4.31,
+   "avg_closing_2": 3.42
+  },
+  {
+   "date": "2026-12-20",
+   "time_uk": "14:30",
+   "home": "Freiburg",
+   "away": "Stuttgart",
+   "fthg": 2,
+   "ftag": 1,
+   "avg_closing_1": 2.07,
+   "avg_closing_x": 3.64,
+   "avg_closing_2": 3.25
+  },
+  {
+   "date": "2026-12-20",
+   "time_uk": "16:30",
+   "home": "Union Berlin",
+   "away": "Hoffenheim",
+   "fthg": 1,
+   "ftag": 5,
+   "avg_closing_1": 4.26,
+   "avg_closing_x": 4.32,
+   "avg_closing_2": 1.67
+  },
+  {
+   "date": "2026-12-20",
+   "time_uk": "18:30",
+   "home": "Schalke 04",
+   "away": "M'gladbach",
+   "fthg": 2,
+   "ftag": 1,
+   "avg_closing_1": 2.37,
+   "avg_closing_x": 3.55,
+   "avg_closing_2": 2.78
   }
  ]
 }
